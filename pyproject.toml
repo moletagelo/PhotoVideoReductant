@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photovideo-reductant"
+version = "0.1.0"
+description = "Restore source photos from photo-stitch videos."
+requires-python = ">=3.10"
+
+[project.scripts]
+photovideo-reductant = "photovideo_reductant.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
