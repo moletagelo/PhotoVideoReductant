@@ -7,6 +7,10 @@ name = "photovideo-reductant"
 version = "0.1.0"
 description = "Restore source photos from photo-stitch videos."
 requires-python = ">=3.10"
+license = { file = "LICENSE" }
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+]
 
 [project.scripts]
 photovideo-reductant = "photovideo_reductant.cli:main"

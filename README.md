@@ -48,6 +48,17 @@ Extract photos:
 python -m photovideo_reductant extract "input.mp4" --output output/input --profile slideshow --gpu cuda --format jpg --quality 95
 ```
 
+## Example
+
+For a real-world example, see [example.md](example.md), which uses Noah Kalina's long-running daily-photo video as a reference case.
+
+It shows:
+
+- why a daily-photo montage is a strong fit for this project
+- which profile to start with
+- what extraction commands to run
+- what the recovered photo output should look like
+
 ## Profiles
 
 - `slideshow`: hard cuts and daily-photo videos.
@@ -70,11 +81,17 @@ output/<video-stem>/
 
 The first implementation uses FFmpeg scene-change extraction with CUDA decoding when available. The package structure leaves room for stronger transition-aware and GPU-native reducers.
 
+## License
+
+This project is licensed under the Apache License 2.0. See [LICENSE](LICENSE) for the full text.
+
 ## Repository Layout
 
 ```text
 .github/                 GitHub issue templates, PR template, and CI workflow
+assets/                  Images embedded by repository documents
 docs/                    Design notes and implementation plans
+example.md               End-to-end example based on a daily-photo video
 src/photovideo_reductant Core Python package
 tests/                   Unit and CLI smoke tests
 ```
